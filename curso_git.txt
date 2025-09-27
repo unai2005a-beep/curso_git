@@ -1,1 +1,3 @@
 Hola esto es el archivo del curso de git.
+
+soy el puto amo de la programacion
